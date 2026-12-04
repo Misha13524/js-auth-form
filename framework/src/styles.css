@@ -1,0 +1,156 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #17233c;
+  background: #edf2f9;
+}
+
+header,
+footer {
+  padding: 16px 24px;
+  text-align: center;
+  background: #fff;
+}
+
+header p,
+footer p {
+  margin: 0;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 460px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+h1 {
+  margin: 0 0 20px;
+  font-size: 30px;
+  text-align: center;
+}
+
+#login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 28px;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 8px 32px rgb(23 35 60 / 12%);
+}
+
+#login-form > p {
+  margin: 0;
+  color: #465472;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+}
+
+input[type='email'],
+input[type='password'] {
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px 12px;
+  border: 1px solid #77849b;
+  border-radius: 8px;
+  font: inherit;
+  color: inherit;
+  background: #fff;
+  transition: border-color 180ms ease;
+}
+
+input[type='checkbox'] {
+  accent-color: #244eb4;
+}
+
+button {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #244eb4;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 600;
+  color: #244eb4;
+  background: #fff;
+  cursor: pointer;
+  transition: background-color 180ms ease;
+}
+
+button[type='button'] + button[type='button'] {
+  margin-top: 8px;
+}
+
+button:hover {
+  background: #edf2ff;
+}
+
+button[type='submit'] {
+  color: #fff;
+  background: #244eb4;
+}
+
+button[type='submit']:hover {
+  background: #19398b;
+}
+
+:focus-visible {
+  outline: 3px solid #244eb4;
+  outline-offset: 3px;
+}
+
+input:focus {
+  border-color: #244eb4;
+}
+
+@media (max-width: 480px) {
+  main {
+    padding: 24px 12px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  #login-form {
+    padding: 18px;
+  }
+}
+
+#login-form input[aria-invalid='true'] {
+  border-color: #b42318;
+}
+
+@keyframes field-error {
+  from {
+    background-color: #fce8e6;
+  }
+
+  to {
+    background-color: #fff;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #login-form input[aria-invalid='true'] {
+    animation: field-error 450ms ease-out;
+  }
+}
+
+#root {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}

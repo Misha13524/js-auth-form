@@ -128,3 +128,23 @@ input:focus {
     padding: 18px;
   }
 }
+
+#login-form input[aria-invalid="true"] {
+  border-color: #b42318;
+}
+
+@keyframes field-error {
+  from {
+    background-color: #fce8e6;
+  }
+
+  to {
+    background-color: #fff;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #login-form input[aria-invalid="true"] {
+    animation: field-error 450ms ease-out;
+  }
+}
